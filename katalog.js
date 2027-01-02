@@ -16,6 +16,19 @@ const RAK = [
 
 const BUKU = [
   {
+    id: "sebelum-pasang",
+    judul: "Sebelum Pasang",
+    rak: "cerita",
+    untuk: "Umum",
+    buka: "/sebelum-pasang/?v=1",
+    pdf: "/sebelum-pasang/sebelum-pasang.pdf",
+    sampul: "sampul-sebelum-pasang.webp",
+    isi: "36 halaman",
+    ringkas: "Seseorang jatuh dari tebing setinggi empat puluh meter dan masih bernapas. Seorang rescuer turun menjemputnya, tepat ketika air laut mulai naik.",
+    terbit: "2027-01-02",
+    kata: "rescuer SAR tebing laut pantai Bali Nusa Penida cerpen penyelamat",
+  },
+  {
     id: "sampai-pagi",
     judul: "Sampai Pagi",
     rak: "cerita",
